@@ -1,6 +1,6 @@
 # livres — standard library only: nothing is installed from PyPI (supply chain, box Decision #17).
 # Base image pinned by digest (python:3.13-slim, 2026-10-31). Dependabot (docker, cooldown 7 days) bumps it.
-FROM python:3.13-slim@sha256:2d44738ebf4ce5f63b9d9ea871e9c7cfdc0426f7b0c97cac915fd88ded1d86bb
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 ARG VERSION=0.0.0-dev
 ARG REVISION=unknown
