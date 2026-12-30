@@ -36,6 +36,8 @@ jobs:
         run: PYTHONPATH=src python -m livres.cli validate
       - name: Unit, integration, end-to-end and contract tests
         run: python -m unittest discover -s tests -t tests -v
+      - name: Release pipeline tests (version guard of release.yml; need git, so not in the image build)
+        run: node --test .github/release/version.test.mjs
 
   image:
     needs: test
